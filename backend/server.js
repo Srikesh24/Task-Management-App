@@ -13,8 +13,8 @@ let otpStore = {};
 const transporter = nodemailer.createTransport({
   service: "gmail",
   auth: {
-    user: "abhinaynampally3889@gmail.com",
-    pass: "otth iogv soyn qmxn"
+    user: "your mail id",
+    pass: "your password"
   }
 });
 
